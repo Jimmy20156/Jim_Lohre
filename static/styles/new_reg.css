@@ -1,0 +1,174 @@
+:root {
+  --glass: rgba(255, 255, 255, 0.85);
+  --accent: #093; /* dark green used for button */
+  --muted: rgba(0, 0, 0, 0.6);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #3ec7d6 0%, #a0e37a 50%, #d2f69f 100%);
+  color: #013220;
+}
+
+header {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 28px;
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0.12), rgba(255, 255, 255, 0.06));
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.brand {
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+nav a {
+  color: #043;
+  text-decoration: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+
+nav a.button {
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: rgba(255, 255, 255, 0.9);
+}
+
+main {
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 36px;
+}
+
+.card {
+  width: calc(100% - 80px);
+  max-width: 1200px;
+  background: transparent;
+  padding: 36px 28px;
+  border-radius: 10px;
+  box-shadow: 0 6px 28px rgba(3, 60, 30, 0.06);
+  backdrop-filter: blur(6px);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 36px;
+  align-items: start;
+}
+
+.col {
+  background: rgba(255, 255, 255, 0.14);
+  padding: 22px;
+  border-radius: 8px;
+  position: relative;
+}
+
+.col h3 {
+  font-size: 14px;
+  margin: 2px 0 12px;
+  color: #013220;
+}
+
+.divider {
+  position: absolute;
+  right: -18px;
+  top: 20px;
+  width: 1px;
+  height: calc(100% - 40px);
+  background: rgba(0, 0, 0, 0.06);
+}
+
+.field {
+  margin-bottom: 10px;
+}
+
+label {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+
+input[type=text],
+input[type=password],
+input[type=date],
+select {
+  width: 100%;
+  padding: 9px 10px;
+  border-radius: 6px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: var(--glass);
+  font-size: 13px;
+  outline: none;
+}
+
+.small {
+  width: 48%;
+  display: inline-block;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.btn-row {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+
+.req {
+  color: red;
+}
+
+button.primary {
+  background: #063b12;
+  color: #fff;
+  border: none;
+  padding: 10px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+footer {
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  color: rgba(0, 0, 0, 0.45);
+  border: solid black 1px;
+}
+
+/* responsive */
+@media (max-width: 920px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .divider {
+    display: none;
+  }
+}
+
+
+.error {
+  color: red;
+  font-size: 0.8em;
+}

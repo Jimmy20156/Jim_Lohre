@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CCMES — Login</title>
+  <link rel="stylesheet" href="/static/styles/new_login.css">
+</head>
+<body>
+  <header>
+    <div class="brand">CCMES</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="/frontend/new_reg.html" class="button">Register</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="container">
+      <div class="photo">
+        <img src="" alt="Students">
+      </div>
+      <div class="login-box">
+        <h2>LOGIN</h2>
+        <form id="loginForm">
+          <div class="field">
+            <label>Username <i class="req">*</i></label>
+            <input type="text" name="username" required placeholder="Username">
+          </div>
+          <div class="field">
+            <label>Password <i class="req">*</i></label>
+            <input type="password" name="password" required placeholder="Password">
+          </div>
+          <div class="remember">
+            <input type="checkbox" id="remember"><label for="remember">Remember me</label>
+          </div>
+          <button type="submit" class="primary">LOGIN</button>
+          <div class="register-link">Already have an Account? <a href="/frontend/new_reg.html">Register Here</a></div>
+        </form>
+      </div>
+    </div>
+  </main>    
+
+  <footer>© 2025 CCUSC Capstone Management and Evaluation System | All Rights Reserved</footer>
+
+  <script>
+    document.getElementById('loginForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      alert('Login submitted (demo)');
+    });
+  </script>  
+</body>
+</html>

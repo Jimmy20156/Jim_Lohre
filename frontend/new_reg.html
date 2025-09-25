@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CCMES — Registration</title>
+  <link rel="stylesheet" href="/static/styles/new_reg.css">
+</head>
+<body>
+  <header>
+    <div class="brand">CCMES</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="/frontend/new_login.html" class="button">Login</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <form id="regForm">
+        <div class="form-grid">
+
+          <!-- Personal Information -->
+          <div class="col">
+            <h3>Personal Information</h3>
+
+            <div class="field">
+              <label for="first">First Name <i class="req">*</i></label>
+              <input type="text" id="first" name="first" required placeholder="First Name"
+                     pattern="[A-Za-z\s]+" title="Letters and spaces only">
+                       <span id="firstError" class="error"></span>
+            </div>
+
+            <div class="field">
+              <label for="middle">Middle Name <i class="req">optional</i></label>
+              <input type="text" id="middle" name="middle" placeholder="Middle Name"
+                     pattern="[A-Za-z\s]+" title="Letters and spaces only">
+                       <span id="firstError" class="error"></span>
+            </div>
+
+            <div class="field">
+              <label for="last">Last Name <i class="req">*</i></label>
+              <input type="text" id="last" name="last" required placeholder="Last Name"
+                     pattern="[A-Za-z\s]+" title="Letters and spaces only">
+                       <span id="firstError" class="error"></span>
+            </div>
+
+            <div class="field">
+              <label for="extension">Extension Name <i class="req">optional</i></label>
+              <input type="text" id="extension" name="extension" placeholder="e.g. Jr."
+                     pattern="[A-Za-z\s]+" title="Letters and spaces only">
+                       <span id="firstError" class="error"></span>
+            </div>
+
+            <div class="field">
+              <label for="gender">Gender <i class="req">*</i></label>
+              <select id="gender" name="gender" required>
+                <option value="">Select</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="bdate">Birthdate <i class="req">*</i></label>
+              <input type="date" id="bdate" name="bdate" required>
+            </div>
+
+            <div class="field">
+              <label for="age">Age</label>
+              <input type="text" id="age" name="age" placeholder="Age" readonly>
+            </div>
+          </div>
+
+          <!-- Login Credentials -->
+          <div class="col" style="padding-right:46px;">
+            <h3>Account Information</h3>
+
+            <div class="field">
+              <label for="idnumber">ID Number <i class="req">*</i></label>
+              <input type="text" id="idnumber" name="idnumber" required placeholder="xxxx-xxxx"
+                     pattern="[0-9]{4}-[0-9]{4}" title="Format: 1234-5678">
+            </div>
+
+            <div class="field">
+              <label for="username">Username <i class="req">*</i></label>
+              <input type="text" id="username" name="username" required placeholder="Username">
+            </div>
+
+            <div class="field">
+              <label for="password">Password <i class="req">*</i></label>
+              <input type="password" id="password" name="password" required placeholder="Password">
+            </div>
+
+            <div class="field">
+              <label for="confirm_password">Confirm Password <i class="req">*</i></label>
+              <input type="password" id="confirm_password" name="confirm_password" required placeholder="Confirm Password">
+            </div>
+
+            <div class="divider"></div>
+          </div>
+
+          <!-- Address -->
+          <div class="col">
+            <h3>Address Information</h3>
+
+            <div class="field">
+              <label for="purok">Purok <i class="req">*</i></label>
+              <input type="text" id="purok" name="purok" required placeholder="Purok">
+            </div>
+
+            <div class="field">
+              <label for="barangay">Municipality <i class="req">*</i></label>
+              <input type="text" id="city" name="city" required placeholder="Municipality">
+            </div>
+
+            <div class="field">
+              <label for="city">Barangay <i class="req">*</i></label>
+              <input type="text" id="barangay" name="barangay" required placeholder="Barangay">
+            </div>
+
+            <div class="field small">
+              <label for="province">Province <i class="req">*</i></label>
+              <input type="text" id="province" name="province" required placeholder="Province">
+            </div>
+
+            <div class="field small" style="float:right">
+              <label for="country">Country <i class="req">*</i></label>
+              <input type="text" id="country" name="country" required placeholder="Country">
+            </div>
+
+            <div style="clear:both"></div>
+
+            <div class="field small">
+              <label for="zipcode">Zip Code <i class="req">*</i></label>
+              <input type="text" id="zipcode" name="zipcode" required placeholder="Zip Code"
+                     pattern="[0-9]+" title="Numbers only">
+            </div>
+
+            <div class="checkbox-row">
+              <input type="checkbox" id="agree" required>
+              <label for="agree">You agree to our Terms and Service and Privacy Policy</label>
+            </div>
+
+            <div class="btn-row">
+              <button type="submit" class="primary">Register</button>
+            </div>
+          </div>
+
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 CCUSC Capstone Management and Evaluation System | All Rights Reserved
+  </footer>
+
+  <SCript src="/scripts/script.js"></SCript>
+</body>
+</html>
